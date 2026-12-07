@@ -22,4 +22,4 @@ export class DataProvider {
         const worksheet = workbook.Sheets[sheetName];
         return XLSX.utils.sheet_to_json(worksheet, { header: 1 });
     }
-}
+} 

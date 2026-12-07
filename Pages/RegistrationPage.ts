@@ -32,4 +32,5 @@ export class RegisterPage {
         await this.confirmPasswordInput.fill(password);
         await this.registerButton.click();
     }
+
 }   
